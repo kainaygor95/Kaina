@@ -1,0 +1,5 @@
+{
+  "name": "Gestão Frota",
+  "description": "Comprehensive fleet management system for Base44, featuring driver tracking, vehicle status monitoring, checklist alerts, and AI-powered fleet analysis.",
+  "requestFramePermissions": []
+}
